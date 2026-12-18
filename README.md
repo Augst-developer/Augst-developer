@@ -63,26 +63,6 @@ I keep expanding my skills by building personal projects, exploring new technolo
 
 <br/>
 
-## `> activity --graph`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Augst-developer&bg_color=0d0b14&color=C4B5FD&line=EC4899&point_color=FFFFFF&area=true&area_color=8B5CF6&hide_border=true&custom_title=Contribution%20Activity" alt="Activity graph" width="100%"/>
-
-</div>
-
-<br/>
-
-## `> trophies`
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Augst-developer&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="Trophies"/>
-
-</div>
-
-<br/>
-
 ## `> contributions --3d`
 
 <div align="center">
@@ -111,6 +91,6 @@ Open to new ideas, collaborations and opportunities.
 
 [![LinkedIn](https://img.shields.io/badge/Talk%20to%20me%20on%20LinkedIn-141321?style=for-the-badge&logo=linkedin&logoColor=C4B5FD&labelColor=141321)](https://www.linkedin.com/in/jserramota/)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=6B7280&center=true&vCenter=true&width=500&height=30&lines=Thanks+for+stopping+by+%E2%9C%A8" alt="Thanks" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=6B7280&center=true&vCenter=true&width=500&height=30&lines=Build.+Break.+Learn.+Repeat." alt="Build. Break. Learn. Repeat." />
 
 </div>
